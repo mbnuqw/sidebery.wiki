@@ -12,23 +12,32 @@ To find and inspect browser's selectors open [Browser Toolbox](https://developer
 
 ---
 
-__Completely hide tabs strip__  
+### Completely hide tabs strip
+<ul>
+
 ```css
 #TabsToolbar {
   display: none;
 }
 ```
+</ul>
 
-__Hide tabs strip only in fullscreen__  
+### Hide tabs strip only in fullscreen
+<ul>
+
 ```css
 #TabsToolbar[inFullscreen="true"] {
   display: none;
 }
 ```
+</ul>
 
-__Hide sidebar top-menu__  
+### Hide sidebar top-menu
+<ul>
+
 ```css
 #sidebar-header {
   display: none;
 }
 ```
+</ul>
