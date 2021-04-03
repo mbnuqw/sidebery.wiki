@@ -13,31 +13,48 @@ To find and inspect browser's selectors open [Browser Toolbox](https://developer
 ---
 
 ### Completely hide tabs strip
-<ul>
 
 ```css
 #TabsToolbar {
   display: none;
 }
 ```
-</ul>
 
 ### Hide tabs strip only in fullscreen
-<ul>
 
 ```css
 #TabsToolbar[inFullscreen="true"] {
   display: none;
 }
 ```
-</ul>
 
 ### Hide sidebar top-menu
-<ul>
 
 ```css
 #sidebar-header {
   display: none;
 }
 ```
-</ul>
+
+### Dynamic native tabs
+
+![Dynamic native tabs](./assets/dynamic-native-tabs.gif)  
+
+- Set window preface value:  
+`Sidebery settings` > `Help` > `Preface value`  
+note: in this example: XXX  
+note: value can be an "empty" unicode sign  
+- Set custom css:
+```css
+#main-window #TabsToolbar {
+  height: 29px !important;
+  overflow: hidden;
+  transition: height .3s .3s !important;
+}
+#main-window[titlepreface*="XXX"] #TabsToolbar {
+  height: 0 !important;
+}
+#main-window[titlepreface*="XXX"] #tabbrowser-tabs {
+  z-index: 0 !important;
+}
+```
