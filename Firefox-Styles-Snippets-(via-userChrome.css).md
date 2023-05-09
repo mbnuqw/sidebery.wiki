@@ -43,18 +43,19 @@ To find and inspect browser's selectors open [Browser Toolbox](https://developer
 - Set window preface value:  
 `Sidebery settings` > `Help` > `Preface value`  
 note: in this example: XXX  
-note: value can be an "empty" unicode sign  
+note: value can be an ["empty" unicode sign](https://unicode-explorer.com/c/200B)  
 - Set custom css:
 ```css
-#main-window #TabsToolbar {
-  height: 29px !important;
+#main-window #titlebar {
   overflow: hidden;
-  transition: height .3s .3s !important;
+  transition: height 0.3s 0.3s !important;
 }
-#main-window[titlepreface*="XXX"] #TabsToolbar {
-  height: 0 !important;
-}
-#main-window[titlepreface*="XXX"] #tabbrowser-tabs {
-  z-index: 0 !important;
-}
+/* Default state: Set initial height to enable animation */
+#main-window #titlebar { height: 3em !important; }
+#main-window[uidensity="touch"] #titlebar { height: 3.35em !important; }
+#main-window[uidensity="compact"] #titlebar { height: 2.7em !important; }
+/* Hidden state: Hide native tabs strip */
+#main-window[titlepreface*="XXX"] #titlebar { height: 0 !important; }
+/* Hidden state: Fix z-index of active pinned tabs */
+#main-window[titlepreface*="XXX"] #tabbrowser-tabs { z-index: 0 !important; }
 ```
