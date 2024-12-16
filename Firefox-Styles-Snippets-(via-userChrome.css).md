@@ -75,22 +75,22 @@ note: value can be an ["empty" unicode sign](https://unicode-explorer.com/c/200B
 #main-window[uidensity="touch"] #TabsToolbar > .toolbar-items { height: 3.35em !important; }
 #main-window[uidensity="compact"] #TabsToolbar > .toolbar-items { height: 2.7em !important; }
 /* Hidden state: Hide native tabs strip */
-#main-window[titlepreface*="​"] #TabsToolbar > .toolbar-items { height: 0 !important; }
+#main-window[titlepreface*="XXX"] #TabsToolbar > .toolbar-items { height: 0 !important; }
 /* Hidden state: Fix z-index of active pinned tabs */
-#main-window[titlepreface*="​"] #tabbrowser-tabs { z-index: 0 !important; }
+#main-window[titlepreface*="XXX"] #tabbrowser-tabs { z-index: 0 !important; }
 /* Hidden state: Hide window buttons in tabs-toolbar */
-#main-window[titlepreface*="​"] #TabsToolbar .titlebar-spacer,
-#main-window[titlepreface*="​"] #TabsToolbar .titlebar-buttonbox-container {
+#main-window[titlepreface*="XXX"] #TabsToolbar .titlebar-spacer,
+#main-window[titlepreface*="XXX"] #TabsToolbar .titlebar-buttonbox-container {
   display: none !important;
 }
 /* [Optional] Uncomment block below to show window buttons in nav-bar (maybe, I didn't test it on non-linux-i3wm env) */
-/* #main-window[titlepreface*="​"] #nav-bar > .titlebar-buttonbox-container,
-#main-window[titlepreface*="​"] #nav-bar > .titlebar-buttonbox-container > .titlebar-buttonbox {
+/* #main-window[titlepreface*="XXX"] #nav-bar > .titlebar-buttonbox-container,
+#main-window[titlepreface*="XXX"] #nav-bar > .titlebar-buttonbox-container > .titlebar-buttonbox {
   display: flex !important;
 } */
 /* [Optional] Uncomment one of the line below if you need space near window buttons */
-/* #main-window[titlepreface*="​"] #nav-bar > .titlebar-spacer[type="pre-tabs"] { display: flex !important; } */
-/* #main-window[titlepreface*="​"] #nav-bar > .titlebar-spacer[type="post-tabs"] { display: flex !important; } */
+/* #main-window[titlepreface*="XXX"] #nav-bar > .titlebar-spacer[type="pre-tabs"] { display: flex !important; } */
+/* #main-window[titlepreface*="XXX"] #nav-bar > .titlebar-spacer[type="post-tabs"] { display: flex !important; } */
 ```
 - userChrome css (without animations):
 ```css
@@ -100,22 +100,22 @@ note: value can be an ["empty" unicode sign](https://unicode-explorer.com/c/200B
  */
 #main-window #TabsToolbar > .toolbar-items { overflow: hidden; }
  /* Hidden state: Hide native tabs strip */
-#main-window[titlepreface*="​"] #TabsToolbar > .toolbar-items { height: 0 !important; }
+#main-window[titlepreface*="XXX"] #TabsToolbar > .toolbar-items { height: 0 !important; }
 /* Hidden state: Fix z-index of active pinned tabs */
-#main-window[titlepreface*="​"] #tabbrowser-tabs { z-index: 0 !important; }
+#main-window[titlepreface*="XXX"] #tabbrowser-tabs { z-index: 0 !important; }
 /* Hidden state: Hide window buttons in tabs-toolbar */
-#main-window[titlepreface*="​"] #TabsToolbar .titlebar-spacer,
-#main-window[titlepreface*="​"] #TabsToolbar .titlebar-buttonbox-container {
+#main-window[titlepreface*="XXX"] #TabsToolbar .titlebar-spacer,
+#main-window[titlepreface*="XXX"] #TabsToolbar .titlebar-buttonbox-container {
   display: none !important;
 }
 /* [Optional] Uncomment block below to show window buttons in nav-bar (maybe, I didn't test it on non-linux-i3wm env) */
-/* #main-window[titlepreface*="​"] #nav-bar > .titlebar-buttonbox-container,
-#main-window[titlepreface*="​"] #nav-bar > .titlebar-buttonbox-container > .titlebar-buttonbox {
+/* #main-window[titlepreface*="XXX"] #nav-bar > .titlebar-buttonbox-container,
+#main-window[titlepreface*="XXX"] #nav-bar > .titlebar-buttonbox-container > .titlebar-buttonbox {
   display: flex !important;
 } */
 /* [Optional] Uncomment one of the line below if you need space near window buttons */
-/* #main-window[titlepreface*="​"] #nav-bar > .titlebar-spacer[type="pre-tabs"] { display: flex !important; } */
-/* #main-window[titlepreface*="​"] #nav-bar > .titlebar-spacer[type="post-tabs"] { display: flex !important; } */
+/* #main-window[titlepreface*="XXX"] #nav-bar > .titlebar-spacer[type="pre-tabs"] { display: flex !important; } */
+/* #main-window[titlepreface*="XXX"] #nav-bar > .titlebar-spacer[type="post-tabs"] { display: flex !important; } */
 ```
 
 <br>
