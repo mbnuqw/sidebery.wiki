@@ -50,9 +50,9 @@ Use https://github.com/MrOtherGuy/firefox-csshacks (https://mrotherguy.github.io
 
 <br>
 
-### Dynamic native tabs
+### Dynamic native tabs (for hiding native horizontal tabs)
 
-![Dynamic native tabs (for hiding native horizontal tabs)](./assets/dynamic-native-tabs.gif)  
+https://github.com/user-attachments/assets/a8c588df-9346-4af9-9b22-78f8f3fec692
 
 Tested on Firefox v134
 
